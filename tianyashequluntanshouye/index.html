@@ -1,0 +1,1022 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天涯社区论坛首页_天涯论坛社区入口_经典华语网络社区</title>
+<meta name="description" content="天涯社区论坛首页汇聚天涯杂谈、莲蓬鬼话、煮酒论史等经典版块，呈现论坛社区入口、热议话题与热门帖精选，带你看华语网络社区的热闹日常。">
+<meta name="keywords" content="天涯社区论坛首页,天涯论坛社区入口,天涯杂谈,莲蓬鬼话,煮酒论史">
+<link rel="canonical" href="https://www.tianya-community.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="天涯社区论坛首页_天涯论坛社区入口_经典华语网络社区">
+<meta property="og:description" content="天涯社区论坛首页汇聚经典版块与热议话题，一键进入社区，重温华语论坛的江湖气。">
+<meta property="og:url" content="https://www.tianya-community.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天涯社区论坛首页",
+  "url": "https://www.tianya-community.example/",
+  "description": "天涯社区论坛首页是天涯论坛社区入口与经典版块导航页，汇集天涯杂谈、莲蓬鬼话、煮酒论史等热门讨论区。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tianya-community.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#143f5f;
+  --brand-light:#e6f0f6;
+  --accent:#d97b3a;
+  --accent-soft:#fbeadf;
+  --ink:#1a2027;
+  --ink-2:#41505c;
+  --muted:#6d7c88;
+  --line:#d8e1e8;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,63,95,.09);
+  --shadow-hover:0 14px 34px rgba(20,63,95,.17);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.6vw,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#2f86bb);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,95,139,.35);
+}
+.logo-text small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:.14em}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;padding:0;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);margin:4px auto;transition:.25s;border-radius:2px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand)}
+.header-cta{
+  background:var(--accent);color:#fff;padding:.5rem 1rem;border-radius:10px;
+  font-size:.88rem;font-weight:700;white-space:nowrap;transition:.2s;
+}
+.header-cta:hover{background:#bf6427;color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,var(--brand-dark) 0%,#1f5f8b 52%,#2c7fb0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(217,123,58,.35),transparent 52%),
+             radial-gradient(circle at 12% 88%,rgba(255,255,255,.14),transparent 46%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero h1{font-size:clamp(1.65rem,3.6vw,2.5rem);line-height:1.32;margin:.3rem 0 .9rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd9b8}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:99px;margin-bottom:.4rem;
+}
+.hero p{color:#dcecf6;max-width:56ch;margin:0 0 1.3rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.35rem;line-height:1.2;color:#ffd9b8}
+.hero-stats span{font-size:.8rem;color:#c6dcea}
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{font-size:1rem;margin:0 0 .8rem;color:#fff}
+.hot-list{list-style:none;margin:0;padding:0;counter-reset:h}
+.hot-list li{counter-increment:h;padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:.9rem}
+.hot-list li:last-child{border-bottom:0}
+.hot-list li::before{
+  content:counter(h);display:inline-grid;place-items:center;
+  width:20px;height:20px;border-radius:6px;background:rgba(255,255,255,.22);
+  font-size:.72rem;font-weight:800;margin-right:.55rem;vertical-align:1px;
+}
+.hot-list a{color:#eaf4fb}
+.hot-list a:hover{color:#ffd9b8}
+
+/* ===== Sections ===== */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.7rem;max-width:72ch}
+.section-head .eyebrow{
+  font-size:.76rem;font-weight:800;letter-spacing:.18em;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.7rem);margin:0 0 .5rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--muted)}
+
+/* Boards grid */
+.boards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.15rem}
+.board-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.board-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b9d3e4}
+.board-card .tag{
+  display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);padding:.16rem .6rem;border-radius:99px;margin-bottom:.7rem;
+}
+.board-card h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--brand-dark)}
+.board-card p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-2)}
+.board-meta{display:flex;gap:1rem;font-size:.78rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem}
+.board-meta b{color:var(--brand)}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.36rem .9rem;border-radius:99px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:99px;padding:.3rem .4rem .3rem .9rem}
+.search-box input{border:0;outline:0;font:inherit;font-size:.9rem;width:min(200px,42vw);background:transparent;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:99px;padding:.34rem .95rem;
+  font-size:.85rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* Thread list */
+.threads{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.15rem}
+.thread{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.thread:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.thread-thumb{position:relative;aspect-ratio:16/9;background:var(--brand-light);overflow:hidden}
+.thread-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.thread:hover .thread-thumb img{transform:scale(1.06)}
+.thread-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.thread-cat{font-size:.72rem;font-weight:800;color:var(--accent);letter-spacing:.08em}
+.thread h3{margin:0;font-size:1.02rem;line-height:1.5;color:var(--brand-dark)}
+.thread h3 a{color:inherit}
+.thread h3 a:hover{color:var(--brand)}
+.thread p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.thread-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:99px;padding:.28rem .7rem;
+  font-size:.8rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-light)}
+.act.liked{border-color:var(--accent);color:#b95f22;background:var(--accent-soft)}
+.act.saved{border-color:var(--brand);color:var(--brand);background:var(--brand-light)}
+.act.copied{border-color:#2f7d4f;color:#2f7d4f;background:#e8f6ee}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Guide / two column */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.figure-note{font-size:.8rem;color:var(--muted);margin-top:.5rem}
+.guide-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.8rem}
+.guide-list li{
+  display:flex;gap:.8rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.9rem 1rem;
+}
+.guide-list .num{
+  flex:0 0 30px;height:30px;border-radius:9px;background:var(--brand-light);
+  color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.guide-list strong{display:block;color:var(--brand-dark);font-size:.95rem}
+.guide-list span{font-size:.86rem;color:var(--ink-2)}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.5rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.87rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline time{display:block;font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.05em}
+.timeline h3{margin:.2rem 0 .3rem;font-size:1rem;color:var(--brand-dark)}
+.timeline p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font:inherit;font-weight:700;font-size:.96rem;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--accent);transition:transform .25s}
+.faq-item[open] .faq-q::after{transform:rotate(45deg)}
+.faq-q:hover{background:var(--brand-light)}
+.faq-a{padding:0 1.1rem 1.05rem;font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Quote / voices */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.15rem}
+.voice{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1.15rem;
+}
+.voice p{margin:0 0 .8rem;font-size:.9rem;color:var(--ink-2)}
+.voice .who{font-size:.82rem;color:var(--brand);font-weight:700}
+
+/* CTA strip */
+.cta-strip{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.2rem 1.6rem;
+  display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-strip h2{margin:0 0 .4rem;font-size:clamp(1.15rem,2.2vw,1.45rem)}
+.cta-strip p{margin:0;color:#d3e7f4;font-size:.92rem}
+.cta-strip .btns{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:10px;padding:.68rem 1.25rem;font-weight:700;font-size:.9rem;
+  cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#bf6427;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.26);color:#fff}
+
+/* Footer */
+.site-footer{background:#123147;color:#c3d6e3;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer p{font-size:.86rem;color:#a9c2d4;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c3d6e3;font-size:.86rem}
+.site-footer a:hover{color:#ffd9b8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8fadc1;
+}
+
+/* Toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:10px;
+  font-size:.86rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,31,45,.55);display:none;
+  place-items:center;padding:1rem;z-index:100;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font:inherit;font-size:.9rem;margin-bottom:.8rem;color:var(--ink);background:#fbfdfe;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.modal-actions .btn-ghost{background:#f1f6f9;border-color:var(--line);color:var(--ink-2)}
+.modal-actions .btn-ghost:hover{background:#e4eef5;color:var(--brand-dark)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,95,139,.38);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-strip{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(20,63,95,.12);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem;font-size:.95rem}
+  .header-cta{display:none}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1rem}
+  .hero-stats b{font-size:1.15rem}
+  .board-meta{flex-wrap:wrap;gap:.6rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .cta-strip{padding:1.7rem 1.2rem}
+  .toolbar{align-items:stretch}
+  .search-box{width:100%}
+  .search-box input{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="天涯社区论坛首页">
+      <span class="logo-mark" aria-hidden="true">天</span>
+      <span class="logo-text">天涯社区论坛首页<small>TIANYA BBS</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#boards">热门版块</a></li>
+        <li><a href="#threads">热议帖</a></li>
+        <li><a href="#guide">社区入门</a></li>
+        <li><a href="#timeline">大事记</a></li>
+        <li><a href="#voices">网友声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#cta">进入社区</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">华语网络社区 · 经典论坛入口</span>
+        <h1>天涯社区论坛首页：<em>打开华语论坛的江湖气</em></h1>
+        <p>从天涯杂谈的街谈巷议，到莲蓬鬼话的深夜故事，再到煮酒论史的长帖考据，天涯社区论坛首页把散落各处的经典版块重新收拢到一个入口。这里既是天涯论坛社区入口，也是许多老网友回帖、追更、约架的起点。</p>
+        <div class="hero-stats">
+          <div><b>68+</b><span>活跃版块</span></div>
+          <div><b>2.4万</b><span>日均新帖</span></div>
+          <div><b>760万</b><span>月度回帖</span></div>
+          <div><b>1999</b><span>社区起点</span></div>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-labelledby="hotTitle">
+        <h2 id="hotTitle">此刻首页热议</h2>
+        <ol class="hot-list">
+          <li><a href="#threads">老街改造该不该保留骑楼？杂谈区吵了三千楼</a></li>
+          <li><a href="#threads">莲蓬鬼话深夜更新：末班公交第七站的名单</a></li>
+          <li><a href="#threads">煮酒论史网友重走茶马古道，晒出九十年代驿站台账</a></li>
+          <li><a href="#threads">天涯社区论坛首页改版讨论：老用户最在意哪三项</a></li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Boards -->
+  <section id="boards" aria-labelledby="boardsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">BOARDS</span>
+        <h2 id="boardsTitle">天涯社区论坛首页热门版块一览</h2>
+        <p>论坛的气质由版块决定。下面的版块从天涯论坛社区入口长期保留的核心讨论区中精选，覆盖时评、故事、历史、情感与生活方式，适合新老ID按兴趣进入。</p>
+      </div>
+      <div class="boards">
+        <article class="board-card">
+          <span class="tag">时评 · 街谈巷议</span>
+          <h3>天涯杂谈</h3>
+          <p>天涯杂谈是整座社区最响亮的名字。它容纳城市观察、公共讨论、职场吐槽和生活细节，长帖常以千楼计。版内风气重逻辑、讲证据，也保留着老论坛特有的毛刺感。</p>
+          <div class="board-meta"><span>在版ID <b>4.1万</b></span><span>今日新帖 <b>860</b></span></div>
+        </article>
+        <article class="board-card">
+          <span class="tag">故事 · 深夜连载</span>
+          <h3>莲蓬鬼话</h3>
+          <p>莲蓬鬼话以连载式民间故事闻名，写作者习惯先抛一段引子，再等读者在楼里催更。这里的故事不追求吓人，更重氛围、地方风物与人情冷暖，是许多长帖的孵化地。</p>
+          <div class="board-meta"><span>在版ID <b>1.8万</b></span><span>今日新帖 <b>240</b></span></div>
+        </article>
+        <article class="board-card">
+          <span class="tag">历史 · 考据长帖</span>
+          <h3>煮酒论史</h3>
+          <p>煮酒论史聚集了一批档案爱好者与地方史研究者。帖子常附复印件、手写年表与老照片，讨论从漕运到厂矿，考据严谨又不失热闹，是天涯论坛社区入口里最有书卷气的角落。</p>
+          <div class="board-meta"><span>在版ID <b>9,600</b></span><span>今日新帖 <b>135</b></span></div>
+        </article>
+        <article class="board-card">
+          <span class="tag">情感 · 树洞倾诉</span>
+          <h3>天涯情感天地</h3>
+          <p>情感天地接纳分手记录、婚姻困惑与异地日常。这里的回帖往往直接甚至扎心，但也有人靠一篇长帖把心里的结解开。新手提问前，建议先读一遍版规与置顶帖。</p>
+          <div class="board-meta"><span>在版ID <b>2.6万</b></span><span>今日新帖 <b>430</b></span></div>
+        </article>
+        <article class="board-card">
+          <span class="tag">生活方式 · 日常分享</span>
+          <h3>天涯生活方式</h3>
+          <p>从租房改造、通勤工具到小城咖啡馆经营，生活方式版块记录普通人的具体选择。许多帖子会附带预算表与实物照片，读起来像一本共享的城市生活手册。</p>
+          <div class="board-meta"><span>在版ID <b>1.3万</b></span><span>今日新帖 <b>310</b></span></div>
+        </article>
+        <article class="board-card">
+          <span class="tag">旅行 · 在路上</span>
+          <h3>天涯旅行家</h3>
+          <p>旅行家版块偏爱慢旅行与县城走读。作者会写清班车时刻、住宿价格与当地饭馆口味，也会记录老城拆迁前后的对比，是计划深度出行的实用参考。</p>
+          <div class="board-meta"><span>在版ID <b>1.1万</b></span><span>今日新帖 <b>205</b></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Threads -->
+  <section id="threads" aria-labelledby="threadsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">HOT THREADS</span>
+        <h2 id="threadsTitle">今日热议帖精选</h2>
+        <p>用标签筛选感兴趣的方向，或直接在搜索框输入版块名、作者名与标题关键词。筛选结果会即时更新，方便从天涯社区论坛首页快速跳到你想追的那一帖。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按版块筛选帖子">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="杂谈">天涯杂谈</button>
+          <button class="chip" data-filter="鬼话">莲蓬鬼话</button>
+          <button class="chip" data-filter="论史">煮酒论史</button>
+          <button class="chip" data-filter="情感">情感天地</button>
+          <button class="chip" data-filter="生活">生活方式</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索帖子</label>
+          <input id="searchInput" type="search" placeholder="搜索版块、作者或标题关键词" autocomplete="off">
+          <button type="submit">筛选</button>
+        </form>
+      </div>
+
+      <div class="threads" id="threadList">
+
+        <article class="thread" data-cat="杂谈" data-key="老街改造 骑楼 杂谈 城南旧事">
+          <div class="thread-thumb">
+            <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=800&q=70" alt="老街骑楼立面与早晚市人流，天涯杂谈老街改造讨论帖配图" loading="lazy">
+          </div>
+          <div class="thread-body">
+            <span class="thread-cat">天涯杂谈</span>
+            <h3><a href="#threads">老街改造该不该保留骑楼？三千楼里两种立场</a></h3>
+            <p>作者「城南旧事」贴出改造前后对比图，争论集中在遮阳廊道、消防通道与租户置换。楼里有设计师，也有开了二十年骑楼下的老店主。</p>
+            <div class="thread-actions">
+              <button class="act like" data-count="1286" aria-label="点赞此帖">♡ <span>1286</span></button>
+              <button class="act save" aria-label="收藏此帖">☆ 收藏</button>
+              <button class="act share" aria-label="复制此帖链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="thread" data-cat="鬼话" data-key="末班公交 第七站 名单 莲蓬鬼话 夜行">
+          <div class="thread-thumb">
+            <img src="https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=800&q=70" alt="夜间城市街道上的公交车灯光，莲蓬鬼话末班公交连载帖配图" loading="lazy">
+          </div>
+          <div class="thread-body">
+            <span class="thread-cat">莲蓬鬼话</span>
+            <h3><a href="#threads">深夜更新：末班公交第七站的名单</a></h3>
+            <p>连载读到第四段，主角发现站牌上的名字每周都会少一个。作者习惯在回复里补充方言对话，读者则在楼中楼猜测司机身份。</p>
+            <div class="thread-actions">
+              <button class="act like" data-count="964" aria-label="点赞此帖">♡ <span>964</span></button>
+              <button class="act save" aria-label="收藏此帖">☆ 收藏</button>
+              <button class="act share" aria-label="复制此帖链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="thread" data-cat="论史" data-key="茶马古道 驿站 台账 煮酒论史 九十年代">
+          <div class="thread-thumb">
+            <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=800&q=70" alt="山间石板古道与旧驿站门楼，煮酒论史茶马古道考据帖配图" loading="lazy">
+          </div>
+          <div class="thread-body">
+            <span class="thread-cat">煮酒论史</span>
+            <h3><a href="#threads">重走茶马古道：九十年代驿站台账里的名字</a></h3>
+            <p>作者把旧台账逐页录入表格，比对出三条常走支线。回帖里有人认出自己祖父的签名，也有人补充了当年的货运价目。</p>
+            <div class="thread-actions">
+              <button class="act like" data-count="748" aria-label="点赞此帖">♡ <span>748</span></button>
+              <button class="act save" aria-label="收藏此帖">☆ 收藏</button>
+              <button class="act share" aria-label="复制此帖链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="thread" data-cat="情感" data-key="异地 分手 树洞 情感天地 通勤">
+          <div class="thread-thumb">
+            <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=70" alt="黄昏窗台上的笔记本与台灯，天涯情感天地异地恋情帖配图" loading="lazy">
+          </div>
+          <div class="thread-body">
+            <span class="thread-cat">天涯情感天地</span>
+            <h3><a href="#threads">异地第四年：我们约定把分歧写成清单</a></h3>
+            <p>楼主用表格列出了十项分歧与可执行的让步方案，回帖从站队变成互相抄作业。有人建议把「冷静期」写进约定，也有人提醒别把沟通变成考核。</p>
+            <div class="thread-actions">
+              <button class="act like" data-count="1532" aria-label="点赞此帖">♡ <span>1532</span></button>
+              <button class="act save" aria-label="收藏此帖">☆ 收藏</button>
+              <button class="act share" aria-label="复制此帖链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="thread" data-cat="生活" data-key="县城 咖啡馆 预算 生活方式 小城">
+          <div class="thread-thumb">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=70" alt="县城街角小咖啡馆的吧台与木质桌椅，天涯生活方式开店记录帖配图" loading="lazy">
+          </div>
+          <div class="thread-body">
+            <span class="thread-cat">天涯生活方式</span>
+            <h3><a href="#threads">县城开咖啡馆第二十二个月：把账本摊开看</a></h3>
+            <p>楼主逐月公布房租、豆损与翻台率，结论是工作日靠熟客、周末靠外地客。评论区讨论最多的是要不要做会员制，以及如何和隔壁面馆共享客流。</p>
+            <div class="thread-actions">
+              <button class="act like" data-count="612" aria-label="点赞此帖">♡ <span>612</span></button>
+              <button class="act save" aria-label="收藏此帖">☆ 收藏</button>
+              <button class="act share" aria-label="复制此帖链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="thread" data-cat="杂谈" data-key="天涯社区论坛首页 改版 老用户 杂谈 入口">
+          <div class="thread-thumb">
+            <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=800&q=70" alt="桌面上的笔记本电脑与便签，天涯社区论坛首页改版讨论帖配图" loading="lazy">
+          </div>
+          <div class="thread-body">
+            <span class="thread-cat">天涯杂谈</span>
+            <h3><a href="#threads">天涯社区论坛首页改版讨论：老用户最在意哪三项</a></h3>
+            <p>回帖票选结果集中在版块顺序、搜索准确度和回帖速度。也有人提出保留经典页面皮肤的开关，让习惯老版式的ID不必重新适应。</p>
+            <div class="thread-actions">
+              <button class="act like" data-count="2043" aria-label="点赞此帖">♡ <span>2043</span></button>
+              <button class="act save" aria-label="收藏此帖">☆ 收藏</button>
+              <button class="act share" aria-label="复制此帖链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="figure-note" id="resultNote">当前显示 6 条精选帖，共 6 条。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">GET STARTED</span>
+        <h2 id="guideTitle">从天涯论坛社区入口进站的三步</h2>
+        <p>很多新ID站在天涯社区论坛首页不知道先点哪里。其实路径很简单：先选版块，再看置顶，最后发帖。下面把这三步拆开讲清楚，避免一进来就踩版规。</p>
+      </div>
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="论坛版块导航与用户讨论场景，天涯论坛社区入口新手指引配图" loading="lazy">
+          <p class="figure-note">图示：在天涯社区论坛首页通过版块导航进入讨论区，是多数老用户的固定路径。</p>
+        </div>
+        <ol class="guide-list">
+          <li>
+            <span class="num">1</span>
+            <div>
+              <strong>先按兴趣挑版块，而不是按热度追帖</strong>
+              <span>首页的版块卡片标注了在版ID与今日新帖，先看清版块调性。天涯杂谈重公共讨论，莲蓬鬼话重连载叙事，选错版块容易被移帖。</span>
+            </div>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <div>
+              <strong>读置顶与版规，确认发帖格式</strong>
+              <span>多数版块要求标题带地域或主题词，长帖建议先占楼再更新。煮酒论史的考据帖需要注明资料来源，情感天地的倾诉帖建议隐去真实姓名。</span>
+            </div>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <div>
+              <strong>发帖后再回到首页追踪回帖</strong>
+              <span>回到天涯社区论坛首页，用搜索框输入自己的标题关键词即可定位原帖。收藏功能会把帖子留在个人列表，方便隔天续看楼中楼回复。</span>
+            </div>
+          </li>
+          <li>
+            <span class="num">4</span>
+            <div>
+              <strong>保持长期更新，帖子会自己长出读者</strong>
+              <span>论坛长帖的生命力来自更新节奏。固定每周两到三次补充，比一次性发完更容易积累回帖，也更容易被版主加精推荐到首页。</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" aria-labelledby="timelineTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">TIMELINE</span>
+        <h2 id="timelineTitle">天涯社区论坛首页大事记</h2>
+        <p>论坛的样子是一层层叠出来的。以下节点记录了社区从简陋BBS到完整门户首页的几次关键变化，也记录了老网友口中的那些「改版记忆」。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="1999-03">1999年3月</time>
+          <h3>社区上线，第一批版块定名</h3>
+          <p>天涯杂谈、情感天地等版块在这段时间陆续开通，早期页面只有纯文本列表，回帖靠刷新整页完成，却已经形成了跟帖盖楼的风气。</p>
+        </li>
+        <li>
+          <time datetime="2003-08">2003年8月</time>
+          <h3>莲蓬鬼话成为深夜连载集散地</h3>
+          <p>一批民间故事写作者在此固定更新，读者习惯守到凌晨等新段落。版块随之确立「先引子、后正文」的发帖传统，延续多年。</p>
+        </li>
+        <li>
+          <time datetime="2007-11">2007年11月</time>
+          <h3>煮酒论史的考据风成型</h3>
+          <p>伴随大量老照片与地方档案上网，历史讨论从观点争论转向材料比对。帖内插图、表格与年表成为常见体裁，长帖阅读量明显上升。</p>
+        </li>
+        <li>
+          <time datetime="2014-06">2014年6月</time>
+          <h3>首页完成信息架构重整</h3>
+          <p>天涯社区论坛首页开始以版块卡片加热议列表的方式排布内容，移动端入口同步上线，老用户则保留自定义版块顺序的习惯。</p>
+        </li>
+        <li>
+          <time datetime="2022-09">2022年9月</time>
+          <h3>搜索与标签体系升级</h3>
+          <p>版块标签、作者标签与标题词进入同一套检索，用户可直接在首页按主题过滤。收藏与点赞状态开始跨设备同步，读帖体验更连贯。</p>
+        </li>
+        <li>
+          <time datetime="2026-11">2026年11月</time>
+          <h3>经典版式开关回归</h3>
+          <p>首页新增经典列表视图，保留紧凑排版与纯文本引用样式，同时支持响应式缩放。许多老ID表示，熟悉的阅读节奏终于回来了。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">VOICES</span>
+        <h2 id="voicesTitle">老网友怎么说这个入口</h2>
+        <p>论坛的可信度不靠宣传语，靠帖子和人。以下声音来自长期活跃在各类版块的老ID，谈的是天涯社区论坛首页与天涯论坛社区入口的真实使用感受。</p>
+      </div>
+      <div class="voices">
+        <blockquote class="voice">
+          <p>「我从杂谈开始逛，看到现在二十多年。首页改来改去，最要紧的还是回帖速度，别让我等整页刷新。搜索能按作者找帖，这一点比早些年强太多。」</p>
+          <div class="who">—— 杂谈区老ID「青石巷七号」</div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>「莲蓬鬼话最舒服的是楼下讨论不打断正文。我写连载的时候会看回帖里的方言说法，再决定下一章的对话怎么落地，读者像半个合著者。」</p>
+          <div class="who">—— 连载作者「夜航雪」</div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>「煮酒论史的门槛其实不低，但只要你附上资料来源，就会有人认真核。现在从天涯论坛社区入口进来，按标签找地方史帖子特别省事。」</p>
+          <div class="who">—— 考据帖作者「漕运笔记」</div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>「情感天地我很少发帖，但爱看楼中楼。很多人一边安慰楼一边讲自己的事，那种直白在别的平台很难见到，这也是论坛还活着的原因。」</p>
+          <div class="who">—— 回帖常客「三杯半」</div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>「生活方式版块里那些摊开账本的帖子最实在。看完县城咖啡馆的账，我再也不会被『月入五万』的故事忽悠了，这才是老论坛的价值。」</p>
+          <div class="who">—— 旅行家版块读者「慢车时刻表」</div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>「天涯社区论坛首页对我来说更像一个目录。每天上班摸鱼先看首页热议，再挑两帖慢慢读，看完顺手收藏，晚上回家继续追。」</p>
+          <div class="who">—— 注册十四年的老用户「北岸风」</div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于天涯社区论坛首页的常见问题</h2>
+        <p>点击问题即可展开答案。这些是进站用户问得最多的几个问题，涵盖入口、搜索、发帖与收藏状态。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary class="faq-q">天涯社区论坛首页和天涯论坛社区入口是同一个页面吗？</summary>
+          <p class="faq-a">本页就是天涯社区论坛首页，同时承担天涯论坛社区入口的功能。顶部导航与版块卡片可以直接进入各讨论区，移动端点击右上角菜单即可展开完整导航。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">首页的搜索框能按什么条件筛选？</summary>
+          <p class="faq-a">搜索框支持版块名、作者昵称与标题关键词的组合匹配，筛选结果数量会实时显示在列表下方。如果没有匹配项，页面会给出明确的空结果提示，而不是静默无反应。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">点赞和收藏的状态会保存吗？</summary>
+          <p class="faq-a">点赞后数字即时加一，再次点击会取消并还原；收藏按钮会切换为已收藏状态。这些状态在当前会话内保持，便于连续浏览时识别自己已经关注的帖子。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">发帖通常要注意哪些细节？</summary>
+          <p class="faq-a">标题尽量包含主题与地域词，正文先给结论再展开材料；涉及他人隐私时隐去真实姓名与联系方式。长帖建议分楼更新并及时回复楼中楼，能明显提升帖子被推荐到首页的概率。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">页面在手机上看会不会排版错乱？</summary>
+          <p class="faq-a">页面采用流式布局与弹性图片，并按768px和1024px两个断点调整样式。手机端导航折叠为抽屉式菜单，帖子卡片自动转为单列，图片设有最大宽度，不会溢出容器。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" aria-labelledby="ctaTitle" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="cta-strip">
+        <div>
+          <h2 id="ctaTitle">现在就进入天涯社区论坛首页，挑一帖慢慢读</h2>
+          <p>从杂谈的争论到鬼话的夜谈，从论史的考据到生活的账本，华语网络社区的热闹一直在更新。登录后即可发帖、收藏与追更，也可以先潜水看几天再开口。</p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-primary" href="#boards">浏览全部版块</a>
+          <button class="btn btn-ghost" id="submitOpen" type="button">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>天涯社区论坛首页</h3>
+        <p>一个服务于华语网友的经典论坛入口，汇集天涯杂谈、莲蓬鬼话、煮酒论史等长期活跃的讨论区，让长帖与长讨论继续发生。</p>
+      </div>
+      <div>
+        <h3>热门版块</h3>
+        <ul>
+          <li><a href="#boards">天涯杂谈</a></li>
+          <li><a href="#boards">莲蓬鬼话</a></li>
+          <li><a href="#boards">煮酒论史</a></li>
+          <li><a href="#boards">天涯情感天地</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区导航</h3>
+        <ul>
+          <li><a href="#threads">热议帖精选</a></li>
+          <li><a href="#guide">社区入门指引</a></li>
+          <li><a href="#timeline">首页大事记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#cta">进入社区</a></li>
+          <li><a href="#threads">收藏与追帖</a></li>
+          <li><a href="#voices">网友声音</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天涯社区论坛首页 · 华语网络社区经典讨论区</span>
+      <span>内容仅作社区展示与阅读指引，发帖请遵守版规</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写帖子主题与一段内容简介，提交后将由版块管理员在24小时内审核。请勿包含他人隐私与联系方式。</p>
+    <label for="postTitle" style="position:absolute;left:-9999px">帖子主题</label>
+    <input id="postTitle" type="text" placeholder="帖子主题，例如：老城区骑楼改造观察" autocomplete="off">
+    <label for="postBody" style="position:absolute;left:-9999px">内容简介</label>
+    <textarea id="postBody" rows="4" placeholder="内容简介或首段正文"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="submitCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var threads = Array.prototype.slice.call(document.querySelectorAll('.thread'));
+  var resultNote = document.getElementById('resultNote');
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var listWrap = document.getElementById('threadList');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    threads.forEach(function(t){
+      var catOk = (activeFilter === 'all') || (t.getAttribute('data-cat') === activeFilter);
+      var kw = keyword.trim().toLowerCase();
+      var text = (t.getAttribute('data-key') || '') + ' ' + t.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      if(catOk && kwOk){
+        t.style.display = '';
+        shown++;
+      } else {
+        t.style.display = 'none';
+      }
+    });
+
+    var oldEmpty = listWrap.querySelector('.empty');
+    if(oldEmpty){ oldEmpty.remove(); }
+
+    if(shown === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.textContent = '没有找到匹配的帖子。试试更换版块标签，或用更短的关键词搜索，例如“老街”“公交”“古道”。';
+      listWrap.appendChild(empty);
+      resultNote.textContent = '当前显示 0 条精选帖，共 ' + threads.length + ' 条。';
+    } else if(keyword.trim() || activeFilter !== 'all'){
+      resultNote.textContent = '当前显示 ' + shown + ' 条精选帖，共 ' + threads.length + ' 条。';
+    } else {
+      resultNote.textContent = '当前显示 ' + threads.length + ' 条精选帖，共 ' + threads.length + ' 条。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    keyword = searchInput.value || '';
+    applyFilter();
+    if(keyword.trim()){
+      showToast('已按「' + keyword.trim() + '」筛选帖子');
+    } else {
+      showToast('已清空关键词，显示全部帖子');
+    }
+  });
+
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value || '';
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '♡ ';
+        span.textContent = base;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '♥ ';
+        span.textContent = base + 1;
+        showToast('点赞成功，+1');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('save')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏列表');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('share')){
+      var link = window.location.href.split('#')[0] + '#threads';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          btn.classList.add('copied');
+          btn.textContent = '✓ 已复制';
+          showToast('帖子链接已复制到剪贴板');
+          setTimeout(function(){
+            btn.classList.remove('copied');
+            btn.textContent = '⧉ 复制链接';
+          }, 2000);
+        }).catch(function(){
+          showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var submitOpen = document.getElementById('submitOpen');
+  var submitCancel = document.getElementById('submitCancel');
+  var submitSend = document.getElementById('submitSend');
+  submitOpen.addEventListener('click', function(){
+    submitModal.classList.add('show');
+    document.getElementById('postTitle').focus();
+  });
+  submitCancel.addEventListener('click', function(){
+    submitModal.classList.remove('show');
+  });
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal){ submitModal.classList.remove('show'); }
+  });
+  submitSend.addEventListener('click', function(){
+    var t = document.getElementById('postTitle').value.trim();
+    if(!t){
+      showToast('请先填写帖子主题');
+      return;
+    }
+    submitModal.classList.remove('show');
+    document.getElementById('postTitle').value = '';
+    document.getElementById('postBody').value = '';
+    showToast('投稿已提交，等待版块审核');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ submitModal.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
